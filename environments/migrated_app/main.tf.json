@@ -1,0 +1,26 @@
+{
+    "resource": [
+        {
+            "null_resource": [
+                {
+                    "migrated_app": [
+                        {
+                            "triggers": {
+                                "name": "migrated_app",
+                                "network": "legacy-net",
+                                "port": 8080
+                            },
+                            "provisioner": [
+                                {
+                                    "local-exec": {
+                                        "command": "echo 'Arrancando servidor migrated_app en red legacy-net puerto 8080'"
+                                    }
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
