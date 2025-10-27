@@ -23,6 +23,7 @@
         {
           "type": "number",
           "default": 8080,
+          
           "description": "(Fase 3) Puerto del servidor"
         }
       ]
